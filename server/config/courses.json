@@ -1,0 +1,8 @@
+[
+  { "slug": "full-stack", "name": "Full Stack Development", "color": "#ff5421", "url": "https://uncodemy.com/all-courses" },
+  { "slug": "python", "name": "Python", "color": "#2b6cb0", "url": "https://uncodemy.com/course/python-training-course-in-noida" },
+  { "slug": "data-science", "name": "Data Science", "color": "#6b46c1", "url": "https://uncodemy.com/course/data-science-training-course-in-noida" },
+  { "slug": "data-analytics", "name": "Data Analytics", "color": "#0f766e", "url": "https://uncodemy.com/all-courses" },
+  { "slug": "ai", "name": "Artificial Intelligence", "color": "#be185d", "url": "https://uncodemy.com/course/artificial-intelligence-training-course-in-noida" },
+  { "slug": "software-testing", "name": "Software Testing", "color": "#b45309", "url": "https://uncodemy.com/all-courses" }
+]
