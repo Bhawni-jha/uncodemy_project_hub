@@ -52,7 +52,7 @@ export default function Card({ project: p, courses, onChange }) {
         {p.githubUrl && <a className="btn sm" href={p.githubUrl} target="_blank" rel="noopener noreferrer nofollow">GitHub</a>}
         <UpvoteButton project={p} onChange={onChange} />
       </div>
-      {course && <a className="btn pri block" href={learnUrl(course, p.slug)} target="_blank" rel="noopener">Is project ko banana seekho</a>}
+      {course && <a className="btn pri block" href={learnUrl(course, p.slug)} target="_blank" rel="noopener">Learn more</a>}
     </article>
   );
 }

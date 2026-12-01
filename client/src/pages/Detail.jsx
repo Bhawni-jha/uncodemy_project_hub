@@ -41,7 +41,7 @@ export default function Detail({ slug, courses }) {
         {course && (
           <div className="cta">
             <div><b>Want to build this yourself?</b><p>Learn the skills for this project in the {course.name} course at Uncodemy.</p></div>
-            <a className="btn pri" href={learnUrl(course, p.slug)} target="_blank" rel="noopener">Is project ko banana seekho</a>
+            <a className="btn pri" href={learnUrl(course, p.slug)} target="_blank" rel="noopener">learn more</a>
           </div>
         )}
       </div>
